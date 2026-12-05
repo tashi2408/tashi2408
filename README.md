@@ -2,39 +2,46 @@
 
 ### Hi, I'm Tashi! 👋
 
-- <i>Currently:</i> Pre-final year student at Ajay Kumar Garg Engineering College. 
+**Software Engineer @ Cloudflare** • Backend Systems, Identity Governance & Infrastructure Automation
 
-I am a Full Stack Developer and Machine Learning Enthusiast. Passionate about learning new inventive technologies to elevate spirits and build communities ❤️. Some technologies I enjoy working with include ReactJS, VueJS, NodeJS, and MongoDB. Languages I hold knowledge about are HTML, SCSS, Javascript, Python, and C++. I am chosen as the ⭐ Google Developer Student Club Lead, AKGEC 2021-2022. ⚡ Outside Tech, I love to dance, swim, enjoy music, and explore nature outdoors.
+I’m a Software Engineer with 3+ years of experience designing backend systems, identity and access governance platforms, and automated cloud workflows[cite: 1, 2]. Previously a Software Development Engineer at **Airbus**, I enjoy architecting systems from scratch, modernizing legacy services, and building agentic AI tools[cite: 1, 3, 5].
 
-<h2>😄 Pronouns:</h2>
+Previously led **Google Developer Student Clubs (GDSC), AKGEC (2021–2022)**, mentoring 1,000+ students[cite: 8, 10]. Outside tech, I love dancing, swimming, music, and exploring nature[cite: 10].
 
-- she/her/hers
+---
 
-<h2>💻 I'm Currently Learning</h2>
+## ⚡ Impact at a Glance
 
-__UX Desigining__
+| Metric | Outcome | Context |
+| :--- | :--- | :--- |
+| **~50,000 / mo** | Automated access requests | Provisioning connectors across 8 enterprise SaaS apps |
+| **~90%** | Fewer manual access tickets | Declarative approval and self-service governance workflows |
+| **85%** | Lower Service Desk cost | End-to-end account lifecycle & password automation |
+| **70%** | Lower API operational cost | Legacy .NET Framework modernization to .NET Core 8 |
+| **80% / 65%** | Fewer defects / faster deploys | CI/CD pipelines & reliability improvements (Jenkins / OpenShift) |
+| **86.7%** | Recall@3 retrieval score | RAG-driven infrastructure remediation assistant[cite: 2, 3, 4, 5, 7] |
 
-- [Google UX Design Professional Certificate](https://www.coursera.org/professional-certificates/google-ux-design?utm_source=gg&utm_medium=sem&utm_campaign=15-GoogleUXDesign-IN&utm_content=15-GoogleUXDesign-IN&campaignid=12609829815&adgroupid=120289736576&device=c&keyword=google%20ux%20certification&matchtype=b&network=g&devicemodel=&adpostion=&creativeid=509135993273&hide_mobile_promo&gclid=CjwKCAjw47eFBhA9EiwAy8kzNEjkz0ZAHvM8rGrg5b7uinYm1JEb2RkarWdYCeNg1LSkzFPFoZFfAxoC5N4QAvD_BwE)
+---
 
-<h2>👯 I’m looking to collaborate with</h2>
+## 🛠️ Tech Stack
 
-Technophiles who wish to build amazing projects blending machine learning with web developemnt.
+* **Languages:** TypeScript, C#, Python, JavaScript, C++
+* **Backend & Cloud:** .NET Core, Node.js, Cloudflare Workers, Microservices, REST APIs, OpenShift/Kubernetes, Docker, Jenkins
+* **Identity & Governance:** Opal, Terraform, OPA/Rego, RBAC/PBAC, LDAP, Active Directory
+* **Data & AI:** Apache NiFi, PostgreSQL, SQL Server, ETL/ELT, RAG & Agentic AI
+* **Frontend:** Angular, React, Vue.js[cite: 2, 3, 4, 5, 6]
 
-<h2>📫 How to reach me:</h2>
+---
 
-<a href="https://www.linkedin.com/in/tashi-gautam/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a>
+## 🏗️ Featured Project
 
-<!--
-**tashi2408/tashi2408** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### **Agent Aegis** — AI-Powered Infrastructure Remediation Agent
+Agentic investigation and remediation assistant with RAG-based retrieval, controlled tool execution, JWT authorization, and human-in-the-loop approvals (*Cloudflare Workers, Durable Objects, Workflows, D1, R2*)[cite: 5].
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 😄 Pronouns
+she/her/hers[cite: 10]
+
+## 📫 How to Reach Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tashi-gautam/)[cite: 10]
